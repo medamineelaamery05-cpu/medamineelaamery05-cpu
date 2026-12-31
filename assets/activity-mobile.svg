@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="590" height="646" viewBox="0 0 590 646" role="img">
 <title>Tech stack and GitHub activity</title>
-<desc>React, JavaScript, PHP, Symfony and MariaDB. 3 contributions over 2 active days in the calendar through 2026-12-31.</desc>
+<desc>React, JavaScript, PHP, Symfony and MariaDB. 6 contributions over 3 active days in the calendar through 2026-12-31.</desc>
 <defs><linearGradient id="panel" x2="1" y2="1"><stop stop-color="#0c1626"/><stop offset="1" stop-color="#070d17"/></linearGradient></defs>
 <g transform="translate(0 0)"><rect x="1" y="1" width="588" height="312" rx="24" fill="url(#panel)" stroke="#23334b" stroke-width="2"/>
 <g transform="translate(30 29) scale(1.2083333333333333)"><path d="M7 7 2 12l5 5m10-10 5 5-5 5M14 4l-4 16" fill="none" stroke="#78ebdf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
@@ -37,13 +37,13 @@
 <g transform="translate(30 28) scale(1.25)"><path d="M2 12h5l3-9 4 18 3-9h5" fill="none" stroke="#78ebdf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
 <text x="73" y="53" fill="#eff6ff" font-family="Arial,Helvetica,sans-serif" font-size="28" font-weight="700" text-anchor="start">GitHub activity</text>
 <text x="560" y="52" fill="#afbdd4" font-family="ui-monospace,Consolas,monospace" font-size="18" font-weight="500" text-anchor="end">26 weeks</text>
-<text x="32" y="110" fill="#78ebdf" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700" text-anchor="start">3</text>
+<text x="32" y="110" fill="#78ebdf" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700" text-anchor="start">6</text>
 <text x="32" y="136" fill="#afbdd4" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="500" text-anchor="start">Contributions</text>
-<text x="220" y="110" fill="#c0a1ff" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700" text-anchor="start">2</text>
+<text x="220" y="110" fill="#c0a1ff" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700" text-anchor="start">3</text>
 <text x="220" y="136" fill="#afbdd4" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="500" text-anchor="start">Active days</text>
 <rect x="188" y="84" width="1" height="52" rx="0" fill="#293751" stroke="none" stroke-width="1"/>
-<text x="402" y="110" fill="#82c8ff" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700" text-anchor="start">1</text>
-<text x="402" y="136" fill="#afbdd4" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="500" text-anchor="start">Public repo</text>
+<text x="402" y="110" fill="#82c8ff" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700" text-anchor="start">2</text>
+<text x="402" y="136" fill="#afbdd4" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="500" text-anchor="start">Public repos</text>
 <rect x="370" y="84" width="1" height="52" rx="0" fill="#293751" stroke="none" stroke-width="1"/>
 <rect x="31" y="162" width="17" height="13.5" rx="3.3" fill="#1b2a40" stroke="none" stroke-width="1"/>
 <text x="31" y="297" fill="#afbdd4" font-family="ui-monospace,Consolas,monospace" font-size="15.5" font-weight="500" text-anchor="start">Jul</text>
@@ -227,10 +227,11 @@
 <rect x="520.5999999999999" y="226.4" width="17" height="13.5" rx="3.3" fill="#1b2a40" stroke="none" stroke-width="1"/>
 <rect x="520.5999999999999" y="242.5" width="17" height="13.5" rx="3.3" fill="#1b2a40" stroke="none" stroke-width="1"/>
 <rect x="520.5999999999999" y="258.6" width="17" height="13.5" rx="3.3" fill="#1b2a40" stroke="none" stroke-width="1"/>
-<rect x="539" y="160" width="21" height="17.5" rx="5" fill="none" stroke="#72ffe0" stroke-width="1.1"/>
-<rect x="541" y="162" width="17" height="13.5" rx="3.3" fill="#72ffe0" stroke="none" stroke-width="1"/>
+<rect x="539" y="160" width="21" height="17.5" rx="5" fill="none" stroke="#36bfb6" stroke-width="1.1"/>
+<rect x="541" y="162" width="17" height="13.5" rx="3.3" fill="#36bfb6" stroke="none" stroke-width="1"/>
 <rect x="541" y="178.1" width="17" height="13.5" rx="3.3" fill="#1b2a40" stroke="none" stroke-width="1"/>
 <rect x="541" y="194.2" width="17" height="13.5" rx="3.3" fill="#1b2a40" stroke="none" stroke-width="1"/>
 <rect x="541" y="210.3" width="17" height="13.5" rx="3.3" fill="#1b2a40" stroke="none" stroke-width="1"/>
-<rect x="541" y="226.4" width="17" height="13.5" rx="3.3" fill="#1b2a40" stroke="none" stroke-width="1"/></g>
+<rect x="539" y="224.4" width="21" height="17.5" rx="5" fill="none" stroke="#72ffe0" stroke-width="1.1"/>
+<rect x="541" y="226.4" width="17" height="13.5" rx="3.3" fill="#72ffe0" stroke="none" stroke-width="1"/></g>
 </svg>
